@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RutaEPN</string>
+    <string name="ruta_formato">%1$s → EPN</string>
+    <string name="titulo_inicio">Viajes a la EPN</string>
+    <string name="titulo_mis_viajes">Mis viajes</string>
+    <string name="chip_todos">Todos</string>
+    <string name="chip_norte">Norte</string>
+    <string name="chip_sur">Sur</string>
+    <string name="chip_valles">Valles</string>
+    <string name="ofrecer_viaje">Ofrecer viaje</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_mapa">Mapa</string>
+    <string name="nav_viajes">Viajes</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="proximamente">Esta sección llegará en la siguiente versión</string>
+    <string name="vacio_inicio">No hay viajes con ese filtro.\nOfrece uno con el botón de abajo.</string>
+    <string name="vacio_mis_viajes">Todavía no ofreces ningún viaje.</string>
+
+    <string name="form_nuevo">Ofrecer viaje</string>
+    <string name="form_editar">Editar viaje</string>
+    <string name="hint_origen">Origen (barrio o sector)</string>
+    <string name="hint_zona">Zona de salida</string>
+    <string name="hint_hora">Hora de salida</string>
+    <string name="hint_punto">Punto de encuentro</string>
+    <string name="label_cupos">Cupos libres</string>
+    <string name="publicar">Publicar viaje</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="error_origen">Escribe el origen</string>
+    <string name="error_zona">Elige una zona</string>
+    <string name="error_hora">Elige la hora</string>
+    <string name="error_punto">Escribe el punto de encuentro</string>
+    <string name="viaje_publicado">Viaje publicado</string>
+    <string name="viaje_actualizado">Cambios guardados</string>
+
+    <string name="detalle_titulo">Detalle del viaje</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="solicitar_cupo">Solicitar cupo</string>
+    <string name="cancelar_solicitud">Cancelar solicitud</string>
+    <string name="sin_cupos">Sin cupos</string>
+    <string name="cupo_solicitado">Cupo solicitado</string>
+    <string name="solicitud_cancelada">Solicitud cancelada</string>
+    <string name="confirmar_eliminar_titulo">¿Eliminar este viaje?</string>
+    <string name="confirmar_eliminar_mensaje">Se quitará de la lista y no se puede deshacer.</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="viaje_eliminado">Viaje eliminado</string>
+    <string name="label_conductor">Conductor</string>
+    <string name="label_hora">Hora de salida</string>
+    <string name="label_cupos_detalle">Cupos libres</string>
+    <string name="label_zona">Zona</string>
+    <string name="label_punto">Punto de encuentro</string>
+    <plurals name="viajes_disponibles">
+        <item quantity="one">%d viaje disponible</item>
+        <item quantity="other">%d viajes disponibles</item>
+    </plurals>
+</resources>
